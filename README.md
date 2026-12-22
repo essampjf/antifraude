@@ -55,6 +55,8 @@ Por isso, a avaliação foi guiada por **Precision, Recall, F1-Score, Curva Prec
 | Random Forest + `SMOTE (0.1)` | 0.50 | 75,9% | **81,1%** | 0.784 | **120** | 38 |
 | **XGBoost (`GridSearchCV`) + `SMOTE (0.1)`** | **0.50** | **84,4%** | **80,4%** | **0.824** | **119** | **22** |
 
+![Curvas Comparativas](beewawrm.png)
+
 ### 💡 Destaques da Análise
 - **O perigo do *Threshold* padrão com balanceamento:** usar `class_weight="balanced"` com limite `0.50` na Regressão Logística gerou ~1.900 falsos positivos; elevar o *threshold* para `0.99` reduziu os alarmes falsos para **71**, mantendo **80,4%** de recall.
 - **Undersampling 1:1 avaliado sem ilusão:** ao manter o conjunto de teste na proporção real (em vez de reduzir o teste para 50/50), ficou claro que descartar 99,8% das compras legítimas do treino degrada severamente a precisão dos modelos.
