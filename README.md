@@ -59,7 +59,7 @@ Por isso, a avaliação foi guiada por **Precision, Recall, F1-Score, Curva Prec
 
 ### 📈 Comparação de Desempenho: Curvas ROC e Precision-Recall
 
-![Curvas ROC e Precision-Recall dos Modelos](curvas.png)
+![Curvas ROC e Precision-Recall dos Modelos](precisionrecall.png)
 
 *Comparação entre Regressão Logística, Random Forest e XGBoost: à esquerda, as curvas ROC (AUC); à direita, as curvas Precision-Recall (AP), mais fiéis a dados desbalanceados, com o ponto vermelho indicando o threshold de decisão adotado em cada modelo.*
 
