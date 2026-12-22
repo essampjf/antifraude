@@ -57,9 +57,11 @@ Por isso, a avaliação foi guiada por **Precision, Recall, F1-Score, Curva Prec
 | Random Forest + `SMOTE (0.1)` | 0.50 | 75,9% | **81,1%** | 0.784 | **120** | 38 |
 | **XGBoost (`GridSearchCV`) + `SMOTE (0.1)`** | **0.50** | **84,4%** | **80,4%** | **0.824** | **119** | **22** |
 
-### Curva Precision Recall
+### 📈 Comparação de Desempenho: Curvas ROC e Precision-Recall
 
-![Explicabilidade SHAP - Curva Precision Recall](precisionrecall.png)
+![Curvas ROC e Precision-Recall dos Modelos](curvas.png)
+
+*Comparação entre Regressão Logística, Random Forest e XGBoost: à esquerda, as curvas ROC (AUC); à direita, as curvas Precision-Recall (AP), mais fiéis a dados desbalanceados, com o ponto vermelho indicando o threshold de decisão adotado em cada modelo.*
 
 ### 🔍 Explicabilidade do Modelo (SHAP - Beeswarm)
 
