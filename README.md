@@ -83,7 +83,7 @@ git clone https://github.com/essampjf/antifraude.git
 cd antifraude
 
 # Instale as dependências
-pip install numpy pandas matplotlib scikit-learn imbalanced-learn xgboost shap jupyter
+pip install -r requirements.txt
 
 # Inicie o Jupyter Notebook
 jupyter notebook
