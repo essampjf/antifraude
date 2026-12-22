@@ -1,5 +1,7 @@
 # 💳 Detecção de Fraudes em Cartões de Crédito com Machine Learning
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/essampjf/antifraude/blob/main/ProjetoAntiFraude.ipynb)
+
 Projeto de Ciência de Dados focado na detecção de transações fraudulentas em um cenário de **desbalanceamento extremo**, comparando modelos lineares e baseados em árvores, estratégias de reamostragem (`Undersampling` e `SMOTE`), ajuste de *thresholds* orientado ao negócio e explicabilidade com **SHAP**.
 
 ---
@@ -55,7 +57,7 @@ Por isso, a avaliação foi guiada por **Precision, Recall, F1-Score, Curva Prec
 | Random Forest + `SMOTE (0.1)` | 0.50 | 75,9% | **81,1%** | 0.784 | **120** | 38 |
 | **XGBoost (`GridSearchCV`) + `SMOTE (0.1)`** | **0.50** | **84,4%** | **80,4%** | **0.824** | **119** | **22** |
 
-![Curvas Comparativas](beewawrm.png)
+![Curvas Comparativas](beeswarm.png)
 
 ### 💡 Destaques da Análise
 - **O perigo do *Threshold* padrão com balanceamento:** usar `class_weight="balanced"` com limite `0.50` na Regressão Logística gerou ~1.900 falsos positivos; elevar o *threshold* para `0.99` reduziu os alarmes falsos para **71**, mantendo **80,4%** de recall.
