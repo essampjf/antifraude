@@ -71,8 +71,8 @@ Por isso, a avaliação foi guiada por **Precision, Recall, F1-Score, Curva Prec
 ### Opção 2: Ambiente Local
 ```bash
 # Clone o repositório
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-cd SEU-REPOSITORIO
+git clone https://github.com/essampjf/antifraude.git
+cd antifraude
 
 # Instale as dependências
 pip install numpy pandas matplotlib scikit-learn imbalanced-learn xgboost shap jupyter
